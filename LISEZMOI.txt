@@ -1,0 +1,30 @@
+﻿PS5CamLoader - camera HD PS5 (CFI-ZEY1) comme webcam sous Windows 10/11 64 bits
+
+INSTALLATION
+1. Une seule fois : lancez "OV580 USB Camera updated.exe" (pilote USB Boot, non
+   fourni ici). Inutile si l'ancien chargeur fonctionne déjà sur ce PC.
+2. Extrayez tout ce dossier à un emplacement définitif, par exemple
+   Documents\PS5CamLoader. Ne lancez rien depuis l'intérieur du fichier ZIP.
+3. Branchez la caméra sur un port USB 3 et double-cliquez sur PS5CamLoader.exe.
+   Le message "Caméra prête" doit s'afficher.
+4. Si cela fonctionne, double-cliquez sur "Activer demarrage automatique.bat".
+   La caméra sera ensuite prête à chaque branchement et ouverture de session.
+
+Les programmes ne sont pas signés : Windows peut afficher un avertissement.
+Les droits administrateur ne sont pas nécessaires.
+
+EN CAS DE PROBLÈME
+- "PS5CamLoader.exe --status" dans un terminal affiche l'état.
+- Journal de l'agent : %LOCALAPPDATA%\PS5CamLoader\agent.log
+- Pour changer de firmware, remplacez firmware.bin, puis relancez l'activation.
+  Celui fourni est votre version "firmware_discord_and_gamma_fix".
+
+DÉSINSTALLATION
+Lancez "Desactiver demarrage automatique.bat", puis supprimez ce dossier.
+
+LICENCE
+GPL v2 ou ultérieure, SANS GARANTIE. Protocole d'envoi dérivé d'OrbisEyeCam,
+Copyright (C) 2013,2014,2019 Antonio Jose Ramos Marquez (bigboss) @psxdev
+https://github.com/psxdev/OrbisEyeCam
+La licence couvre le code, pas firmware.bin, qui appartient à ses auteurs.
+Compilation : source/build.sh (MinGW-w64).
